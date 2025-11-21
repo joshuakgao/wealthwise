@@ -21,7 +21,6 @@ class OpenRouter:
         """
         dotenv.load_dotenv()
         api_key = os.environ.get("OPENROUTER_API_KEY")
-        print(api_key)
         assert api_key is not None, "OPENROUTER_API_KEY environment variable is not set."
 
         self.client = OpenAI(

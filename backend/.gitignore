@@ -1,2 +1,5 @@
 __pycache__
 .venv
+sec-edgar-filings
+.vscode
+.ruff_cache
